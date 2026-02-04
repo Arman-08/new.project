@@ -1,3 +1,3 @@
 # new.project
 this is my first repository
-Author - Arman
+Author - Arman (Self Learner)
